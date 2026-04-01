@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1969 Ford Mustang Fastback | Legend Reimagined</title>
+    <meta name="description"
+        content="Experience the timeless power and iconic design of the classic 1969 Ford Mustang Fastback.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Outfit:wght@600;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- 1. Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">MUSTANG<span>'69</span></div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#specs">Specs</a></li>
+                    <li><a href="#heart">Engine</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-image-container">
+            <img src="images/hero_mustang_1774996169135.png"
+                alt="1969 Ford Mustang Fastback Front Angle" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-headline">Legend<br>Reimagined</h1>
+            <p class="hero-subheading">Classic American Muscle, Timeless Power.</p>
+            <a href="#specs" class="btn btn-primary" id="enter-site-btn">EXPLORE SPECS</a>
+        </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">The Legacy of <span class="accent">Power</span></h2>
+                <p class="about-text">
+                    The 1969 Ford Mustang Fastback is not just a car; it's a testament to the raw, unbridled spirit of
+                    classic American muscle. Born in an era where power ruled the streets, the '69 Fastback redefined
+                    performance aesthetics. With its aggressive stance, signature racing stripes, and earth-shaking V8
+                    rumble, it stands today as an iconic masterpiece of automotive history—a timeless legend built for
+                    those who demand absolute dominance on the road.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Specs Section -->
+    <section id="specs" class="specs section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title text-center">Technical Specifications</h2>
+            <div class="specs-grid">
+                <div class="spec-card">
+                    <i class="fa-solid fa-engine specs-icon"></i>
+                    <i class="fa-solid fa-gear specs-icon"></i>
+                    <h3>Engine</h3>
+                    <p>Dominant V8</p>
+                </div>
+                <div class="spec-card">
+                    <i class="fa-solid fa-car-side specs-icon"></i>
+                    <h3>Body Style</h3>
+                    <p>Fastback Coupe</p>
+                </div>
+                <div class="spec-card">
+                    <i class="fa-regular fa-calendar specs-icon"></i>
+                    <h3>Era</h3>
+                    <p>Late 1960s</p>
+                </div>
+                <div class="spec-card">
+                    <i class="fa-solid fa-palette specs-icon"></i>
+                    <h3>Design Highlights</h3>
+                    <p>Hood scoop, aggressive grille, racing stripes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.5 Engine Reveal Section -->
+    <section id="engine-reveal" class="engine-xray section-padding bg-darker">
+        <div class="container xray-wrapper">
+            <div class="xray-content">
+                <h2 class="section-title">Mechanical Masterpiece</h2>
+                <p>Experience the raw engineering beneath the hood of the '67 Mustang. Initiate the disassembly sequence
+                    to pull back the physical layers and reveal the pure power within.</p>
+                <ul class="specs-list">
+                    <li><i class="fa-solid fa-gear"></i> <strong>Engine:</strong> 390 Cubic Inch FE V8 Block</li>
+                    <li><i class="fa-solid fa-wrench"></i> <strong>Chassis:</strong> Independent A-arm front suspension
+                    </li>
+                </ul>
+                <button id="trigger-reveal" class="btn btn-primary">Initiate Disassembly</button>
+            </div>
+
+            <div class="xray-flip-card" id="xray-flip-card">
+                <div class="xray-flip-inner">
+                    <!-- Front: Engine X-Ray Images -->
+                    <div class="xray-flip-front xray-visual">
+                        <img src="images/media__1775000452330.jpg"
+                            alt="Disassembled Engine Bay" class="car-base">
+                        <img src="images/media__1775000439874.jpg"
+                            alt="Assembled Yellow Mustang" class="car-cover" id="car-mask-layer">
+                        <!-- Flip hint badge -->
+                        <div class="flip-badge"><i class="fa-solid fa-rotate"></i> Flip</div>
+                    </div>
+                    <!-- Back: Yellow Premium Panel -->
+                    <div class="xray-flip-back">
+                        <div class="flip-back-content">
+                            <div class="flip-back-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <h3>390 FE V8</h3>
+                            <p class="flip-engine-label">Big Block Power</p>
+                            <ul class="flip-spec-list">
+                                <li><span>Displacement</span><strong>390 cu in / 6.4L</strong></li>
+                                <li><span>Configuration</span><strong>V8 OHV</strong></li>
+                                <li><span>Output</span><strong>335 hp @ 4,600 rpm</strong></li>
+                                <li><span>Torque</span><strong>462 lb-ft @ 2,800 rpm</strong></li>
+                                <li><span>Compression</span><strong>10.5:1</strong></li>
+                                <li><span>Induction</span><strong>Holley 4-barrel carb</strong></li>
+                            </ul>
+                            <div class="flip-back-badge">MUSTANG '69</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.6 Engine Video Section -->
+    <section id="heart" class="engine-video section-padding bg-darker">
+        <div class="container">
+            <div class="engine-video-content text-center">
+                <h2 class="section-title">The Heart of the <span class="accent">Beast</span></h2>
+                <div class="video-container">
+                    <video autoplay loop muted playsinline class="premium-video">
+                        <source src="images/Car_engine_disassembly_202604010344.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-overlay"></div>
+                </div>
+                <p class="video-caption">A detailed technical look at the iconic V8 power plant in a state of disassembly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Visual Tour</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/front_mustang_1774996232540.png"
+                        alt="Front Grille Detail">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/side_mustang_1774996311040.png"
+                        alt="Side Profile">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/interior_mustang_1774996479081.png"
+                        alt="Interior Dashboard">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Features Section -->
+    <section class="features section-padding bg-darker">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Shine Paint Quality</h3>
+                    <p>A flawless, multi-stage vibrant yellow finish that captures the light and reflects pure attitude.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3>Performance Build</h3>
+                    <p>Engineered for raw power from the ground up, delivering torque that pins you to your seat.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Classic Design Heritage</h3>
+                    <p>Preserving the spirit of '69 while meeting the exacting standards of modern automotive
+                        excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Pricing Section -->
+    <section id="pricing" class="pricing section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Choose Your Build</h2>
+            <div class="pricing-grid">
+                <!-- Tier 1 -->
+                <div class="pricing-card">
+                    <div class="pricing-card-inner">
+                        <div class="pricing-card-front">
+                            <h3>Classic Edition</h3>
+                            <div class="price">$45,000</div>
+                            <div class="flip-hint"><i class="fa-solid fa-arrow-rotate-right"></i> Hover to explore</div>
+                        </div>
+                        <div class="pricing-card-back">
+                            <ul class="pricing-features">
+                                <li>Basic restoration</li>
+                                <li>Original engine</li>
+                                <li>Stock interior</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline">Select Plan</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tier 2 (Highlighted) -->
+                <div class="pricing-card highlighted">
+                    <div class="pricing-card-inner">
+                        <div class="pricing-card-front">
+                            <div class="popular-badge">Most Popular</div>
+                            <h3>Performance Edition</h3>
+                            <div class="price">$65,000</div>
+                            <div class="flip-hint"><i class="fa-solid fa-arrow-rotate-right"></i> Hover to explore</div>
+                        </div>
+                        <div class="pricing-card-back">
+                            <ul class="pricing-features">
+                                <li>Upgraded V8 engine</li>
+                                <li>Performance tires & suspension</li>
+                                <li>Custom paint finish</li>
+                            </ul>
+                            <a href="#" class="btn btn-primary">Select Plan</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tier 3 -->
+                <div class="pricing-card">
+                    <div class="pricing-card-inner">
+                        <div class="pricing-card-front">
+                            <h3>Collector’s Edition</h3>
+                            <div class="price">$85,000</div>
+                            <div class="flip-hint"><i class="fa-solid fa-arrow-rotate-right"></i> Hover to explore</div>
+                        </div>
+                        <div class="pricing-card-back">
+                            <ul class="pricing-features">
+                                <li>Fully restored & customized</li>
+                                <li>Premium interior finish</li>
+                                <li>Limited edition detailing</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline">Select Plan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Interaction Guide Section -->
+    <section class="guide bg-darker">
+        <div class="container">
+            <div class="guide-content">
+                <div class="guide-item">
+                    <i class="fa-regular fa-hand-pointer"></i>
+                    <span>Hover for shine</span>
+                </div>
+                <div class="guide-item">
+                    <i class="fa-solid fa-arrow-pointer"></i>
+                    <span>Click to explore</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Call to Action Section -->
+    <section id="contact" class="cta section-padding">
+        <div class="container cta-container">
+            <h2>Experience the Legend</h2>
+            <p>Ready to feel the rumble? Connect with our restoration specialists today.</p>
+            <a href="#" class="btn btn-primary btn-large">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">MUSTANG<span>'69</span></div>
+                    <p>Preserving muscle car heritage one build at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#specs">Specs</a>
+                    <a href="#gallery">Gallery</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mustang Classics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Liquid Distortion Filter for Reveal -->
+    <svg style="position: absolute; width: 0; height: 0;" aria-hidden="true">
+        <filter id="liquid-filter">
+            <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="25" />
+        </filter>
+    </svg>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
